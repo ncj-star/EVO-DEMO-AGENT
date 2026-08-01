@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.evo-agent/
+*.log
+.idea/
+.verify-ws/
+.demo-script-ws/
+.fix-verify-ws/
+.a2a-demo-ws/

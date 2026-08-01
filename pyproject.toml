@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evo-agent"
+version = "0.1.0"
+description = "Evo Agent Relay - 本地 Agent 开发工具：CLI + Agent Runtime + MCP Host + A2A Server/Client"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==7.4.0"]
+
+[project.scripts]
+evo-agent = "evo_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evo_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
